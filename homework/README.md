@@ -9,6 +9,18 @@
 | [`01-boolean-conditions`](01-boolean-conditions/README.md) | ДЗ 1. Главы 2.1–2.2: логический тип и составные условия, 12 задач из задачника |
 | [`02-if-elif-else`](02-if-elif-else/README.md) | ДЗ 2. Главы 2.3–2.5: диапазоны, `if` / `elif` / `else`, вложенные условия, 14 задач |
 | [`03-while-for`](03-while-for/README.md) | ДЗ 3. Главы 3.2–3.3: циклы `while` и `for in`, 16 задач из задачника |
+| [`04-range`](04-range/README.md) | ДЗ 4. Глава 3.4: Функция range(), 7 задач из задачника |
+| [`05-praktika-for`](05-praktika-for/README.md) | ДЗ 5. Глава 3.5: Практика for in, 7 задач из задачника |
+| [`06-indeksy-spiska`](06-indeksy-spiska/README.md) | ДЗ 6. Глава 3.6: Перебор списка по индексам, 7 задач из задачника |
+| [`08-srezy`](08-srezy/README.md) | ДЗ 8. Глава 3.8: Срезы, 7 задач из задачника |
+| [`09-srez`](09-srez/README.md) | ДЗ 9. Глава 3.9: Объект slice, 7 задач из задачника |
+| [`10-metody-spiskov-1`](10-metody-spiskov-1/README.md) | ДЗ 10. Глава 3.10: Методы списков: часть 1, 7 задач из задачника |
+| [`11-metody-spiskov-2`](11-metody-spiskov-2/README.md) | ДЗ 11. Глава 3.11: Методы списков: часть 2, 7 задач из задачника |
+| [`12-metody-spiskov-3`](12-metody-spiskov-3/README.md) | ДЗ 12. Глава 3.12: Методы списков: часть 3, 7 задач из задачника |
+| [`14-funkcii-kollekciy`](14-funkcii-kollekciy/README.md) | ДЗ 14. Глава 3.14: Функции для коллекций, 7 задач из задачника |
+| [`15-sum`](15-sum/README.md) | ДЗ 15. Глава 3.15: Функция sum(), 7 задач из задачника |
+| [`16-truthy-falsy`](16-truthy-falsy/README.md) | ДЗ 16. Глава 3.16: Truthy и Falsy, 7 задач из задачника |
+| [`17-logicheskie-znacheniya-none`](17-logicheskie-znacheniya-none/README.md) | ДЗ 17. Глава 3.17: and, or и None, 7 задач из задачника |
 
 ## Что лежит в папке ДЗ
 
